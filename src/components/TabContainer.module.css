@@ -1,0 +1,50 @@
+.tabContainer {
+  width: 100%;
+  max-width: 800px; /* Constrain width for larger screens */
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.tabList {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb; /* border-gray-200 */
+}
+
+.tabListItem {
+  flex: 1;
+  padding: 1rem 0.5rem; /* p-4 px-2 */
+  text-align: center;
+  cursor: pointer;
+  background-color: #f9fafb; /* bg-gray-50 */
+  color: #6b7280; /* text-gray-500 */
+  font-weight: 500; /* font-medium */
+  transition: all 0.2s ease-in-out;
+  border: none;
+  outline: none;
+}
+
+.tabListItem:hover {
+  background-color: #e5e7eb; /* bg-gray-200 */
+  color: #1f2937; /* text-gray-900 */
+}
+
+.tabListItemActive {
+  background-color: #ffffff;
+  color: #1f2937; /* text-gray-900 */
+  border-bottom: 2px solid #6366f1; /* border-indigo-500 */
+}
+
+.tabContentContainer {
+  padding: 1.5rem; /* p-6 */
+  display: flex;
+  justify-content: center; /* Center the meter within the tab content */
+}
+
+.tabContent {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}

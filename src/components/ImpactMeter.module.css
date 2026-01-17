@@ -1,0 +1,68 @@
+.meterContainer {
+  background-color: #ffffff; /* bg-white */
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+  padding: 1.5rem; /* p-6 */
+  margin: 1rem; /* m-4 */
+  width: 20rem; /* w-80 */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+  .meterContainer {
+    width: 90%; /* Adjust width for smaller screens */
+    margin: 0.5rem auto; /* Center with smaller margin */
+  }
+}
+
+.meterTitle {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 600; /* font-semibold */
+  margin-bottom: 0.5rem; /* mb-2 */
+}
+
+.meterDescription {
+  color: #4b5563; /* text-gray-600 */
+  margin-bottom: 1rem; /* mb-4 */
+  font-size: 0.875rem; /* text-sm */
+}
+
+.meterBarBackground {
+  width: 100%;
+  background-color: #e5e7eb; /* bg-gray-200 */
+  border-radius: 9999px; /* rounded-full */
+  height: 1rem; /* h-4 */
+  margin-bottom: 0.5rem; /* mb-2 */
+  position: relative;
+  overflow: hidden; /* To ensure rounded ends of the inner bar */
+}
+
+.meterBarFill {
+  height: 100%;
+  border-radius: 9999px; /* rounded-full */
+}
+
+.meterPercentage {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem; /* text-xs */
+  font-weight: 700; /* font-bold */
+  color: #1f2937; /* text-gray-800 */
+}
+
+.meterStatus {
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+  text-align: center;
+  margin-top: 0.5rem; /* mt-2 */
+}
+
+.meterStatus span {
+  font-weight: 700; /* font-bold */
+}
